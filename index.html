@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Novum Foedus - Traducción Google</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: white;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+            box-sizing: border-box;
+            color: #333;
+        }
+        h1 {
+            color: #1a1a1a;
+            margin-bottom: 40px;
+            font-size: 2.8em;
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.1);
+        }
+        p.info {
+            margin-top: -20px;
+            margin-bottom: 30px;
+            font-size: 1.1em;
+            color: #666;
+            text-align: center;
+            max-width: 800px;
+        }
+        .button-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 25px;
+            justify-items: center;
+            max-width: 1200px;
+            width: 100%;
+            padding: 20px;
+        }
+        .language-item {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            text-align: center;
+            padding: 15px;
+            border-radius: 10px;
+            background-color: #f9f9f9;
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .language-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.12);
+        }
+        .language-title {
+            font-size: 1.3em;
+            font-weight: bold;
+            color: #007bff;
+            margin-bottom: 10px;
+        }
+        .language-button {
+            background-color: #007bff; /* Azul vibrante */
+            color: white;
+            padding: 14px 28px;
+            border: none;
+            border-radius: 30px; /* Más redondeado para un aspecto moderno */
+            font-size: 1.1em;
+            cursor: pointer;
+            text-decoration: none;
+            text-align: center;
+            transition: background-color 0.3s ease, transform 0.2s ease;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.15);
+            width: 100%;
+            max-width: 180px; /* Ancho máximo para el botón */
+        }
+        .language-button:hover {
+            background-color: #0056b3; /* Azul más oscuro al pasar el ratón */
+            transform: translateY(-2px);
+            box-shadow: 0 5px 10px rgba(0, 0, 0, 0.2);
+        }
+        .language-button:active {
+            transform: translateY(0);
+            box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        /* Estilos para idiomas con escrituras no latinas */
+        .language-title.script-non-latin {
+            font-size: 1.5em; /* Un poco más grande para mejor legibilidad */
+        }
+        .language-button.script-non-latin {
+            font-size: 1.2em; /* Un poco más grande en el botón también */
+        }
+
+        /* Responsive adjustments */
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.2em;
+            }
+            .button-grid {
+                grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+                gap: 20px;
+            }
+            .language-button {
+                padding: 12px 24px;
+                font-size: 1em;
+            }
+        }
+        @media (max-width: 480px) {
+            h1 {
+                font-size: 1.8em;
+            }
+            p.info {
+                font-size: 1em;
+            }
+            .button-grid {
+                grid-template-columns: 1fr;
+                gap: 15px;
+            }
+            .language-item {
+                width: 90%;
+            }
+        }
+    </style>
+</head>
+<body>
+    <h1>Novum Foedus</h1>
+    <p class="info">Haz clic en un botón para intentar ver el Evangelio de Mateo en el traductor de Google, traduciendo la página de Bible.com al idioma seleccionado. La efectividad puede variar.</p>
+
+    <div class="button-grid">
+        <!-- Ejemplo de URL para Google Translate:
+        https://translate.google.com/translate?sl=auto&tl=[código_idioma]&u=[URL_a_traducir]
+        sl=auto: detecta el idioma de origen automáticamente
+        tl: código del idioma al que traducir
+        u: la URL de la página a traducir
+        -->
+
+        <div class="language-item">
+            <div class="language-title">Español</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=es&u=https://www.bible.com/es/bible/128/MAT.1.RVC" target="_blank" class="language-button">Ver en Google Translate</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title">English</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=en&u=https://www.bible.com/en/bible/1/MAT.1.KJV" target="_blank" class="language-button">View in Google Translate</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title">Português</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=pt&u=https://www.bible.com/pt/bible/129/MAT.1.ARC" target="_blank" class="language-button">Ver no Google Translate</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title">Français</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=fr&u=https://www.bible.com/fr/bible/81/MAT.1.LSG" target="_blank" class="language-button">Voir sur Google Traduction</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title">Deutsch</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=de&u=https://www.bible.com/de/bible/10/MAT.1.LUT84" target="_blank" class="language-button">In Google Übersetzer ansehen</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title">Italiano</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=it&u=https://www.bible.com/it/bible/104/MAT.1.LND" target="_blank" class="language-button">Vedi su Google Traduttore</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title script-non-latin">中文 (Mandarín)</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=zh-CN&u=https://www.bible.com/zh-CN/bible/48/MAT.1.CUVS" target="_blank" class="language-button script-non-latin">在谷歌翻译中查看</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title script-non-latin">日本語 (Japonés)</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=ja&u=https://www.bible.com/ja/bible/814/MAT.1.JA2000" target="_blank" class="language-button script-non-latin">Google翻訳で表示</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title script-non-latin">한국어 (Coreano)</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=ko&u=https://www.bible.com/ko/bible/197/MAT.1.KRV" target="_blank" class="language-button script-non-latin">Google 번역에서 보기</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title script-non-latin">العربية (Árabe)</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=ar&u=https://www.bible.com/ar/bible/309/MAT.1.ALBAB" target="_blank" class="language-button script-non-latin">عرض في ترجمة جوجل</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title script-non-latin">Русский (Ruso)</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=ru&u=https://www.bible.com/ru/bible/400/MAT.1.RSP" target="_blank" class="language-button script-non-latin">Смотреть в Google Переводчике</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title script-non-latin">हिन्दी (Hindi)</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=hi&u=https://www.bible.com/hi/bible/1373/MAT.1.ERVG-HI" target="_blank" class="language-button script-non-latin">Google अनुवाद में देखें</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title script-non-latin">Ελληνικά (Griego)</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=el&u=https://www.bible.com/el/bible/127/MAT.1.SBLGNT" target="_blank" class="language-button script-non-latin">Δείτε στο Google Μετάφραση</a>
+        </div>
+        <div class="language-item">
+            <div class="language-title script-non-latin">עברית (Hebreo)</div>
+            <a href="https://translate.google.com/translate?sl=auto&tl=iw&u=https://www.bible.com/he/bible/1155/GEN.1.WLC" target="_blank" class="language-button script-non-latin">הצג בתרגום גוגל</a>
+        </div>
+    </div>
+</body>
+</html>
